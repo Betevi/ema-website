@@ -1,0 +1,126 @@
+body {
+  margin: 0;
+  line-height: normal;
+}
+
+:root {
+  /* Figma Variables */
+
+  /* Spacing */
+  --4: 4px;
+  --8: 8px;
+  --12: 12px;
+  --16: 16px;
+  --20: 20px;
+  --41: 4px;
+  --81: 8px;
+  --121: 12px;
+  --Letter-spacing: 0px;
+  --Radius-8: 8px;
+  --Regular: 400;
+
+  /* Color */
+  --Black-10: rgba(0, 0, 0, 0.1);
+  --Black-20: rgba(0, 0, 0, 0.2);
+  --Black-40: rgba(0, 0, 0, 0.4);
+  --Black-100: #000;
+  --Color-1: #e6f1fd;
+
+  /* Font */
+  --Font: Inter;
+
+  /* Common Style Variables */
+
+  /* Color */
+  --color-blue: #0022ff;
+  --color-crimson: #cd0242;
+  --color-darkslategray-100: #333;
+  --color-darkslategray-200: rgba(51, 51, 51, 0.09);
+  --color-darkslategray-300: rgba(51, 51, 51, 0.1);
+  --color-gainsboro: #d9d9d9;
+  --color-gray-100: #929292;
+  --color-gray-200: rgba(0, 0, 0, 0.5);
+  --color-mediumslateblue: #2d44d5;
+  --color-white: #fff;
+  --color-whitesmoke: #f9f9fa;
+
+  /* Gap */
+  --gap-1: 1px;
+  --gap-2: 2px;
+  --gap-4: 4px;
+  --gap-6: 6px;
+  --gap-8: 8px;
+  --gap-10: 10px;
+  --gap-11: 11px;
+  --gap-12: 12px;
+  --gap-15: 15px;
+  --gap-16: 16px;
+  --gap-18: 18px;
+  --gap-20: 20px;
+  --gap-24: 24px;
+  --gap-30: 30px;
+  --gap-32: 32px;
+
+  /* Padding */
+  --padding-0: 0px;
+  --padding-1: 1px;
+  --padding-2: 2px;
+  --padding-3: 3px;
+  --padding-4: 4px;
+  --padding-5: 5px;
+  --padding-8: 8px;
+  --padding-11: 11px;
+  --padding-12: 12px;
+  --padding-13: 13px;
+  --padding-14: 14px;
+  --padding-15: 15px;
+  --padding-17: 17px;
+  --padding-18: 18px;
+  --padding-20: 20px;
+  --padding-22: 22px;
+  --padding-24: 24px;
+  --padding-28: 28px;
+  --padding-30: 30px;
+  --padding-32: 32px;
+  --padding-36: 36px;
+  --padding-72: 72px;
+
+  /* BorderRadius */
+  --br-10: 10px;
+  --br-20: 20px;
+
+  /* Font */
+  --font-jetbrains-mono: JetBrains Mono;
+
+  /* FontSize */
+  --fs-12: 12px;
+  --fs-14: 14px;
+
+  /* Borders */
+  --border-1: 0.5px solid var(--Black-10);
+
+  /* Shadows */
+  --shadow-drop: 0px 4px 4px rgba(0, 0, 0, 0.25);
+  --shadow-drop-1: 0px 9px 14px rgba(255, 4, 95, 0.5);
+  --text-shadow-1: 0.5px 0 0 var(--Black-10), 0 0.5px 0 var(--Black-10),
+    -0.5px 0 0 var(--Black-10), 0 -0.5px 0 var(--Black-10);
+
+  /* WidthHeights */
+  --height-16: 16px;
+  --height-20: 20px;
+  --height-24: 24px;
+  --height-32: 32px;
+  --height-40: 40px;
+  --min-h-24: 24px;
+  --min-w-24: 24px;
+  --width-16: 16px;
+  --width-20: 20px;
+  --width-24: 24px;
+  --width-32: 32px;
+  --width-40: 40px;
+
+  /* LineHeights */
+  --lh-16: 16px;
+  --lh-20: 20px;
+  --lh-22: 22px;
+}
